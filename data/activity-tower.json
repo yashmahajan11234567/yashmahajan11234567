@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T08:43:38+00:00",
+ "generated_at": "2026-12-18T08:37:49+00:00",
  "user": "yashmahajan11234567",
  "commits_per_branch_limit": 10,
  "totals": {
-  "repositories": 18,
-  "branches": 24,
-  "commits_displayed": 212
+  "repositories": 19,
+  "branches": 25,
+  "commits_displayed": 222
  },
  "repositories": [
   {
@@ -673,6 +673,83 @@
        "message": "hello-spring-ci",
        "date": "2026-06-25T10:08:35Z",
        "url": "https://github.com/yashmahajan11234567/Full-Stack-AI-DevOps-Masterclass/commit/321bd40f637ca66cd0e9864f324c5e547d82642a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "insiderOne",
+   "url": "https://github.com/yashmahajan11234567/insiderOne",
+   "description": "A lightweight Node.js job board with persistent saved jobs, REST APIs, automated tests and CI.",
+   "is_fork": false,
+   "color": "#363ce2",
+   "branches": [
+    {
+     "name": "master",
+     "url": "https://github.com/yashmahajan11234567/insiderOne/tree/master",
+     "total_commits": 20,
+     "commits_displayed": 10,
+     "commits": [
+      {
+       "sha": "370b58b",
+       "message": "Remediate audit findings: document live deployment and pin wrangler",
+       "date": "2026-12-18T06:01:03Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/370b58b3334814f7ff080bea11912543d571f0f3"
+      },
+      {
+       "sha": "9774e13",
+       "message": "Fix asset key hash regex: capture extension instead of lookahead",
+       "date": "2026-12-17T21:14:23Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/9774e138644b5f96e3c6efd7ebab5d8326d98552"
+      },
+      {
+       "sha": "d0e3b4e",
+       "message": "Fix hashed asset key regex: 10-char hash, not 8",
+       "date": "2026-12-17T20:47:33Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/d0e3b4e1073fde66b0cb9feb3da29b0de2e9b8ed"
+      },
+      {
+       "sha": "6f8235d",
+       "message": "Serve static assets via hashed KV key mapping",
+       "date": "2026-12-17T20:28:33Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/6f8235db9082577b15308d46e85b724277ef344e"
+      },
+      {
+       "sha": "c8e246d",
+       "message": "Fix static asset serving via env.__STATIC_CONTENT.get()",
+       "date": "2026-12-17T20:00:28Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/c8e246d0545912bb2798c8d83edc682aebd97584"
+      },
+      {
+       "sha": "9cf75d2",
+       "message": "Try public/ prefix for static asset keys",
+       "date": "2026-12-17T19:50:21Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/9cf75d2371db88e7e50cb9f93b589bb7329aff51"
+      },
+      {
+       "sha": "d2b7f81",
+       "message": "Serve static assets via env.__STATIC_CONTENT.get()",
+       "date": "2026-12-17T19:48:17Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/d2b7f818b6e48dc0c98cd20a8bd4cbd055350d94"
+      },
+      {
+       "sha": "b4b9b94",
+       "message": "Debug: inspect __STATIC_CONTENT binding type",
+       "date": "2026-12-17T19:45:48Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/b4b9b948d1f5b29eaa40663a782209ff13e79304"
+      },
+      {
+       "sha": "96f13ba",
+       "message": "Add debug __env endpoint to test __STATIC_CONTENT.get()",
+       "date": "2026-12-17T19:43:33Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/96f13ba00c0be0f458aa9ab090b8a9cad7520883"
+      },
+      {
+       "sha": "29c6c41",
+       "message": "Fix static asset binding: use env.__STATIC_CONTENT",
+       "date": "2026-12-17T19:41:23Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/29c6c41aa54ee56b6091605c7e8c3eb8fb261b1c"
       }
      ]
     }
@@ -1499,9 +1576,15 @@
     {
      "name": "main",
      "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/tree/main",
-     "total_commits": 40,
+     "total_commits": 41,
      "commits_displayed": 10,
      "commits": [
+      {
+       "sha": "49ec287",
+       "message": "chore: update profile graphics [skip ci]",
+       "date": "2026-12-17T08:43:51Z",
+       "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/commit/49ec287aef99621037d81d258db9a620b07d9718"
+      },
       {
        "sha": "89966d8",
        "message": "chore: update profile graphics [skip ci]",
@@ -1555,12 +1638,6 @@
        "message": "chore: update profile graphics [skip ci]",
        "date": "2026-12-08T13:34:23Z",
        "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/commit/d323966a0d47787a098113c025ca8a434da5ed4b"
-      },
-      {
-       "sha": "b075548",
-       "message": "chore: update profile graphics [skip ci]",
-       "date": "2026-12-07T11:54:54Z",
-       "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/commit/b07554843270d420892d231e95a1a735698957cf"
       }
      ]
     },
