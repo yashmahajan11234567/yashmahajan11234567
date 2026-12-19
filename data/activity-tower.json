@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:37:49+00:00",
+ "generated_at": "2026-12-19T08:20:09+00:00",
  "user": "yashmahajan11234567",
  "commits_per_branch_limit": 10,
  "totals": {
@@ -688,9 +688,33 @@
     {
      "name": "master",
      "url": "https://github.com/yashmahajan11234567/insiderOne/tree/master",
-     "total_commits": 20,
+     "total_commits": 24,
      "commits_displayed": 10,
      "commits": [
+      {
+       "sha": "6a36e4f",
+       "message": "Fix Saved Jobs empty state and filter chip remove button",
+       "date": "2026-12-18T12:15:52Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/6a36e4f037927e943c67ab4496a8315f98d8f89f"
+      },
+      {
+       "sha": "5e3e9f6",
+       "message": "Final UI refinements: labelled Save buttons, improved filter chips, brown/cream/yellow brand palette, and results header",
+       "date": "2026-12-18T11:44:03Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/5e3e9f64cefd5806b4eb16d3b589fec10650c3a7"
+      },
+      {
+       "sha": "d589922",
+       "message": "Redesign frontend as Insider Jobs and fix Cloudflare deploy workflow",
+       "date": "2026-12-18T10:06:42Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/d589922e52166935913d2de8e6daf64b9abe899c"
+      },
+      {
+       "sha": "bffd0dc",
+       "message": "Remediate audit findings: P0/P1/P2 fixes across frontend, backend, and tests",
+       "date": "2026-12-18T09:03:50Z",
+       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/bffd0dcc2c5f6c9105eb37054a4086fc0db834b4"
+      },
       {
        "sha": "370b58b",
        "message": "Remediate audit findings: document live deployment and pin wrangler",
@@ -726,30 +750,6 @@
        "message": "Try public/ prefix for static asset keys",
        "date": "2026-12-17T19:50:21Z",
        "url": "https://github.com/yashmahajan11234567/insiderOne/commit/9cf75d2371db88e7e50cb9f93b589bb7329aff51"
-      },
-      {
-       "sha": "d2b7f81",
-       "message": "Serve static assets via env.__STATIC_CONTENT.get()",
-       "date": "2026-12-17T19:48:17Z",
-       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/d2b7f818b6e48dc0c98cd20a8bd4cbd055350d94"
-      },
-      {
-       "sha": "b4b9b94",
-       "message": "Debug: inspect __STATIC_CONTENT binding type",
-       "date": "2026-12-17T19:45:48Z",
-       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/b4b9b948d1f5b29eaa40663a782209ff13e79304"
-      },
-      {
-       "sha": "96f13ba",
-       "message": "Add debug __env endpoint to test __STATIC_CONTENT.get()",
-       "date": "2026-12-17T19:43:33Z",
-       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/96f13ba00c0be0f458aa9ab090b8a9cad7520883"
-      },
-      {
-       "sha": "29c6c41",
-       "message": "Fix static asset binding: use env.__STATIC_CONTENT",
-       "date": "2026-12-17T19:41:23Z",
-       "url": "https://github.com/yashmahajan11234567/insiderOne/commit/29c6c41aa54ee56b6091605c7e8c3eb8fb261b1c"
       }
      ]
     }
@@ -1576,9 +1576,15 @@
     {
      "name": "main",
      "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/tree/main",
-     "total_commits": 41,
+     "total_commits": 42,
      "commits_displayed": 10,
      "commits": [
+      {
+       "sha": "961be70",
+       "message": "chore: update profile graphics [skip ci]",
+       "date": "2026-12-18T08:38:04Z",
+       "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/commit/961be70e0229aece774d25e9052e8910ba2253b5"
+      },
       {
        "sha": "49ec287",
        "message": "chore: update profile graphics [skip ci]",
@@ -1632,12 +1638,6 @@
        "message": "chore: update profile graphics [skip ci]",
        "date": "2026-12-09T15:16:50Z",
        "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/commit/e808ec2bbacb4278d33c7735e29c60882c2b8329"
-      },
-      {
-       "sha": "d323966",
-       "message": "chore: update profile graphics [skip ci]",
-       "date": "2026-12-08T13:34:23Z",
-       "url": "https://github.com/yashmahajan11234567/yashmahajan11234567/commit/d323966a0d47787a098113c025ca8a434da5ed4b"
       }
      ]
     },
